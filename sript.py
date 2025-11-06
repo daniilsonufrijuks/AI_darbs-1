@@ -211,7 +211,6 @@ class QuestionGenerator(TextProcessor):
         B) [option B]
         C) [option C]
         D) [option D]
-        Answer: [correct letter]
         
         Make sure the questions test comprehension of the text and the options are plausible but only one is correct.
         
@@ -285,7 +284,6 @@ class QuestionGenerator(TextProcessor):
                         'C': 'Literature',
                         'D': 'History'
                     },
-                    'correct_answer': 'A'
                 })
         
         return questions
@@ -387,7 +385,7 @@ class ResultPresenter:
             print(f"\n  Q{i}: {question_data['question']}")
             for option, text in question_data['options'].items():
                 print(f"     {option}) {text}")
-            print(f"    Correct answer: {question_data['correct_answer']}")
+            #print(f"    Correct answer: {question_data['correct_answer']}")
 
 
 def check_environment_variables():
